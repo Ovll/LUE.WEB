@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUE Sales & Production System</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/wwwroot/css/style.css" />
+  </head>
+  <body class="bg-gray-100 font-sans leading-normal tracking-normal">
+    <div id="app" class="min-h-screen flex flex-col">
+      <!-- Navigation Header -->
+      <header class="bg-blue-600 text-white p-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+          <h1 class="text-2xl font-bold">LUE Management</h1>
+          <nav>
+            <ul class="flex space-x-4">
+              <li><button class="nav-button p-2 rounded hover:bg-blue-700" data-page="products">Products</button></li>
+              <li><button class="nav-button p-2 rounded hover:bg-blue-700" data-page="orders">Orders</button></li>
+              <li><button class="nav-button p-2 rounded hover:bg-blue-700" data-page="clients">Clients</button></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="container mx-auto p-6 flex-grow">
+        <!-- Dynamic Content will be loaded here by JavaScript -->
+        <div id="content-area" class="bg-white p-8 rounded-lg shadow-lg">
+          <!-- Initial content or loading message -->
+          <p class="text-center text-gray-500">Loading application...</p>
+        </div>
+      </main>
+
+      <!-- Footer -->
+      <footer class="bg-gray-800 text-white p-4 text-center mt-auto">&copy; 2025 LUE Company. All rights reserved.</footer>
+    </div>
+
+    <!-- Main JavaScript Application File -->
+    <script type="module" src="/wwwroot/js/app.js"></script>
+  </body>
+</html>
